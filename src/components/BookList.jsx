@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Container, Row, Col, Form } from "react-bootstrap";
 import SingleBook from "./SingleBook";
-import "../App.css"; // se vuoi aggiungere margini/padding
 
 function BookList({ books }) {
   const [searchQuery, setSearchQuery] = useState("");
