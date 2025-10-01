@@ -2,7 +2,8 @@ import { useState } from 'react'
 import MyNav from './components/MyNav';
 import Footer from './components/Footer'
 import Welcome from './components/Welcome'
-import Books from './components/Books'
+import BookList from './components/BookList'
+import fantasy from "./data/fantasy.json";
 import './App.css'
 
 function App() {
@@ -12,7 +13,7 @@ function App() {
     <>
       <MyNav />
       <Welcome />
-      <Books />
+      <BookList books={fantasy} />
       <Footer />
     </>
   )
